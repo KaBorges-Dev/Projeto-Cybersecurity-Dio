@@ -1,0 +1,27 @@
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Chaves e credenciais
+*.key
+.env
+.env.*
+!.env.example
+
+# Registros privados
+*.log
+log.txt
+
+# Arquivos temporários
+*.tmp
+*.bak
+.DS_Store
+
+# Arquivos gerados pelo ambiente UV
+src/

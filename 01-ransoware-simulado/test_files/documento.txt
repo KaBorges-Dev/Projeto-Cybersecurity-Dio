@@ -1,0 +1,4 @@
+ Este é um documento de teste do projeto de cibersegurança da DIO.
+
+Objetivo: demonstrar o funcionamento da criptografia
+e da descriptografia utilizando Python.

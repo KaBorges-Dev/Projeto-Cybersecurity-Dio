@@ -1,0 +1,4 @@
+ANOTAÇÕES DO LABORATÓRIO
+
+Teste de criptografia utilizando a biblioteca Fernet.
+Ambiente controlado para fins educacionais.
