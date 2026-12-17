@@ -51,3 +51,41 @@ Além da parte prática, o projeto permitiu entender a importância de medidas p
 ## Objetivo
 
 Este projeto tem finalidade exclusivamente educacional e foi desenvolvido para demonstrar conceitos de cibersegurança em ambiente controlado, sem comprometer sistemas ou dados de terceiros.
+
+## Estrutura do projeto
+
+```text
+Projeto-Cybersecurity-Dio/
+├── 01-ransoware-simulado/
+│   ├── descriptografar.py
+│   ├── gerar_arquivos_teste.py
+│   ├── ransoware.py
+│   └── test_files/
+├── 02-keylogger-simulado/
+│   ├── keylogger_simulado.py
+│   └── registro_teste.txt
+├── images/
+│   ├── keylogger/
+│   └── ransoware/
+├── .gitignore
+├── README.md
+└── requirements.txt
+```
+
+## Evidências do projeto
+
+### Ransomware Simulado
+
+As imagens abaixo demonstram a geração dos arquivos de teste, a execução da simulação de criptografia e o processo de recuperação dos arquivos.
+
+### Keylogger Simulado
+
+As imagens demonstram o funcionamento do programa, o registro voluntário de texto e o resultado gerado durante o teste.
+
+## Considerações finais
+
+O desenvolvimento deste projeto foi uma oportunidade de colocar em prática os conhecimentos adquiridos durante o curso de Cibersegurança da DIO.
+
+As atividades permitiram compreender melhor o funcionamento de algumas ameaças digitais, além de reforçar a importância da proteção de dados, do uso de backups e da conscientização sobre segurança da informação.
+
+Foi uma experiência importante para desenvolver meus conhecimentos em Python e ampliar minha compreensão sobre a área de cibersegurança.
