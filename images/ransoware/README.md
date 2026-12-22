@@ -40,6 +40,6 @@ Apresenta o código responsável por utilizar a chave gerada anteriormente para 
 
 ### 07 — Execução da descriptografia
 
-<img src="07-execucao-descriptografia.png" width="650">
+<img src="07-execucao-descriptografia.png" width="800">
 
 Demonstra a execução do script de descriptografia e a verificação dos arquivos originais, concluindo a simulação de recuperação dos documentos.
