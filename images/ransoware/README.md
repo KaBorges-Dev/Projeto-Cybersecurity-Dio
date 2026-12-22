@@ -22,13 +22,13 @@ Apresenta a implementação da criptografia utilizando a biblioteca Fernet, incl
 
 ### 04 — Execução da criptografia
 
-<img src="04-execucao-criptografia.png" width="650">
+<img src="04-execucao-criptografia.png" width="800">
 
 Mostra a execução do programa e a confirmação de que os arquivos de teste foram criptografados com sucesso.
 
 ### 05 — Arquivos criptografados
 
-<img src="05-arquivos-criptografados.png" width="650">
+<img src="05-arquivos-criptografados.png" width="750">
 
 Exibe o conteúdo dos arquivos após a criptografia, demonstrando que os dados originais foram transformados em informações ilegíveis sem a chave correspondente.
 
