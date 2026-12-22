@@ -34,7 +34,7 @@ Exibe o conteúdo dos arquivos após a criptografia, demonstrando que os dados o
 
 ### 06 — Código de descriptografia
 
-<img src="06-codigo-descriptografia.png" width="500">
+<img src="06-codigo-descriptografia.png" width="300">
 
 Apresenta o código responsável por utilizar a chave gerada anteriormente para descriptografar os arquivos e recuperar seu conteúdo original.
 
