@@ -10,7 +10,7 @@ Código responsável por criar a pasta `test_files` e gerar documentos fictício
 
 ### 02 — Execução do gerador de arquivos
 
-![Execução do gerador](images/ransoware/02-execucao-gerador.png)
+<img src="02-execucao-gerador.png" width="450">
 
 Demonstra a execução do script e a criação dos arquivos de teste, que servirão como base para a simulação.
 
