@@ -28,7 +28,7 @@ Mostra a execução do programa e a confirmação de que os arquivos de teste fo
 
 ### 05 — Arquivos criptografados
 
-<img src="05-arquivos-criptografados.png" width="750">
+<img src="05-arquivos-criptografados.png" width="850">
 
 Exibe o conteúdo dos arquivos após a criptografia, demonstrando que os dados originais foram transformados em informações ilegíveis sem a chave correspondente.
 
