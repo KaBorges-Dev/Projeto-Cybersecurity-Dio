@@ -16,7 +16,6 @@ Demonstra a execução do script e a criação dos arquivos de teste, que servir
 
 ### 03 — Código de criptografia
 
-![Código de criptografia](images/ransoware/03-execucao-criptografia.png)
 <img src="03-execucao-criptografia.png" width="650">
 
 Apresenta a implementação da criptografia utilizando a biblioteca Fernet, incluindo a geração e o carregamento da chave e a criação de cópias criptografadas dos arquivos.
