@@ -10,7 +10,7 @@ Código responsável por criar a pasta `test_files` e gerar documentos fictício
 
 ### 02 — Execução do gerador de arquivos
 
-<img src="02-execucao-gerador.png" width="450">
+<img src="02-execucao-gerador.png" width="650">
 
 Demonstra a execução do script e a criação dos arquivos de teste, que servirão como base para a simulação.
 
