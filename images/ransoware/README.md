@@ -16,7 +16,7 @@ Demonstra a execução do script e a criação dos arquivos de teste, que servir
 
 ### 03 — Código de criptografia
 
-<img src="03-execucao-criptografia.png" width="650">
+<img src="03-execucao-criptografia.png" width="350">
 
 Apresenta a implementação da criptografia utilizando a biblioteca Fernet, incluindo a geração e o carregamento da chave e a criação de cópias criptografadas dos arquivos.
 
