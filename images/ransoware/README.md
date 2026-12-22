@@ -4,7 +4,7 @@ Abaixo estão algumas imagens que mostram as etapas do desenvolvimento e da exec
 
 ### 01 — Código gerador de arquivos
 
-<img src="./images/images/01-codigo-gerador.png" width="650">
+<img src=".01-codigo-gerador.png" width="650">
 
 Código responsável por criar a pasta `test_files` e gerar documentos fictícios que serão utilizados nos testes de criptografia.
 
